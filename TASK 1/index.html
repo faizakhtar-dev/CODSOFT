@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Faiz Akhtar — Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <!-- Signature spine element: tracks scroll progress and active section -->
+      <aside class="spine" aria-hidden="true">
+        <div class="spine-mark">FA</div>
+        <div class="spine-track">
+          <div class="spine-fill" id="spineFill"></div>
+          <div class="spine-dots" id="spineDots">
+            <span class="spine-dot" data-target="home"></span>
+            <span class="spine-dot" data-target="about"></span>
+            <span class="spine-dot" data-target="skills"></span>
+            <span class="spine-dot" data-target="projects"></span>
+            <span class="spine-dot" data-target="resume"></span>
+            <span class="spine-dot" data-target="contact"></span>
+          </div>
+        </div>
+        <div class="spine-foot">EST. 2019</div>
+      </aside>
+
+      <main>
+        <nav class="topnav">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#resume">Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- ============ HEADER / HERO ============ -->
+        <header class="hero" id="home">
+          <div class="container-inner">
+            <div class="hero-role">Full-Stack Developer</div>
+            <h1>
+              Faiz Akhtar builds products people <em>actually enjoy</em> using.
+            </h1>
+            <p>
+              I design and ship web applications end to end — from data models
+              to pixel-level interface details — with five years building for
+              startups and product teams.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">View my work →</a>
+              <a class="btn btn-ghost" href="#" download
+                >Download résumé (PDF)</a
+              >
+            </div>
+          </div>
+        </header>
+
+        <!-- ============ ABOUT ============ -->
+        <section id="about">
+          <div class="eyebrow">01 — About</div>
+          <div class="about-grid">
+            <!-- Replace with <img src="your-photo.jpg" alt="Jordan Blake"> -->
+            <div class="avatar"><span>JB</span></div>
+            <div class="about-bio">
+              <h2 style="margin-bottom: 1.2rem; font-size: 1.9rem">
+                A developer who cares about the details other people skip.
+              </h2>
+              <p>
+                I'm a full-stack developer based in Hazaribagh, Jharkhand,
+                specializing in building fast, accessible web applications with
+                React and Node.js. Over the past five years I've worked with
+                early-stage startups and established product teams to take ideas
+                from a whiteboard sketch to a shipped, maintained product.
+              </p>
+              <p>
+                I care most about the parts of software that users never
+                consciously notice: load times, clear error states, and
+                interfaces that behave the way people expect. Outside of client
+                work, I write about frontend architecture and contribute to a
+                handful of open-source tooling projects.
+              </p>
+              <dl class="about-facts">
+                <div class="fact">
+                  <dt>Based in</dt>
+                  <dd>Hazaribagh, Jharkhand</dd>
+                </div>
+                <div class="fact">
+                  <dt>Experience</dt>
+                  <dd>1+ years</dd>
+                </div>
+                <div class="fact">
+                  <dt>Focus</dt>
+                  <dd>Web applications, design systems</dd>
+                </div>
+                <div class="fact">
+                  <dt>Currently</dt>
+                  <dd>Open to select freelance work</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ SKILLS ============ -->
+        <section id="skills">
+          <div class="eyebrow">02 — Skills</div>
+          <div class="sec-head">
+            <h2>Tools I reach for.</h2>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3>Frontend</h3>
+              <div class="tag-row">
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">CSS / Sass</span>
+                <span class="tag">Accessibility (WCAG)</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>Backend</h3>
+              <div class="tag-row">
+                <span class="tag">Node.js</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">REST &amp; GraphQL</span>
+                <span class="tag">Python</span>
+                <span class="tag">Redis</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>Tooling &amp; Practice</h3>
+              <div class="tag-row">
+                <span class="tag">Git</span>
+                <span class="tag">Docker</span>
+                <span class="tag">CI / CD</span>
+                <span class="tag">Testing (Jest, Playwright)</span>
+                <span class="tag">Figma</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ PROJECTS ============ -->
+        <section id="projects">
+          <div class="eyebrow">03 — Projects</div>
+          <div class="sec-head">
+            <h2>Selected work.</h2>
+          </div>
+          <div class="projects-list">
+            <div class="project">
+              <div class="project-thumb thumb-a" data-tag="Web App"></div>
+              <div>
+                <span class="project-num">Project 01</span>
+                <h3>Ledgerline — small-business invoicing</h3>
+                <p>
+                  A React and Node.js application that lets freelancers create,
+                  send, and track invoices, with automated payment reminders.
+                  Reduced average payment delay for pilot users by 40%.
+                </p>
+                <div class="project-links">
+                  <a href="#">Live site ↗</a>
+                  <a href="#">Source ↗</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project">
+              <div class="project-thumb thumb-b" data-tag="Dashboard"></div>
+              <div>
+                <span class="project-num">Project 02</span>
+                <h3>Northwind Analytics dashboard</h3>
+                <p>
+                  An internal analytics dashboard built with Next.js and
+                  PostgreSQL, visualizing sales data across 12 regional teams
+                  with role-based access control.
+                </p>
+                <div class="project-links">
+                  <a href="#">Case study ↗</a>
+                  <a href="#">Source ↗</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project">
+              <div class="project-thumb thumb-c" data-tag="Open Source"></div>
+              <div>
+                <span class="project-num">Project 03</span>
+                <h3>formkit-lite</h3>
+                <p>
+                  A lightweight, accessible form-validation library for React,
+                  published as an open-source package with over 400 weekly
+                  downloads.
+                </p>
+                <div class="project-links">
+                  <a href="#">npm ↗</a>
+                  <a href="#">Source ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ RESUME ============ -->
+        <section id="resume" class="resume-band">
+          <div class="eyebrow">04 — Résumé</div>
+          <div class="resume-inner">
+            <div>
+              <h2>Want the full breakdown of my experience?</h2>
+              <p>
+                Download a PDF copy of my résumé, including full work history,
+                education, and references.
+              </p>
+            </div>
+            <a class="btn btn-on-dark" href="#" download>Download PDF ↓</a>
+          </div>
+        </section>
+
+        <!-- ============ CONTACT ============ -->
+        <section id="contact">
+          <div class="eyebrow">05 — Contact</div>
+          <div class="sec-head">
+            <h2>Let's work together.</h2>
+          </div>
+          <div class="contact-grid">
+            <div>
+              <dl class="contact-list">
+                <li>
+                  <dt>Email</dt>
+                  <a href="mailto:[email protected]">faizakhtar774@gmail.com</a>
+                </li>
+                <li>
+                  <dt>Phone</dt>
+                  <a href="tel:+15125550148">+91 9142139297</a>
+                </li>
+                <li>
+                  <dt>Location</dt>
+                  <span>Hazaribagh Jharkhand India</span>
+                </li>
+              </dl>
+              <div class="socials">
+                <a href="#">LinkedIn ↗</a>
+                <a href="#">GitHub ↗</a>
+                <a href="#">Twitter / X ↗</a>
+              </div>
+            </div>
+            <div class="avail-card">
+              <div>
+                <span class="dot"></span><strong>Currently available</strong>
+              </div>
+              <p>
+                I'm taking on a limited number of freelance and contract
+                projects starting next month. If you have something in mind,
+                reach out and I'll get back to you within two business days.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <footer>
+          <span
+            >© <span id="year"></span> Faiz Akhtar. All rights reserved.</span
+          >
+          <div class="footer-links">
+            <a href="#home" class="to-top">Back to top ↑</a>
+            <a href="#">Privacy</a>
+            <a href="#" download>Résumé</a>
+          </div>
+        </footer>
+      </main>
+    </div>
+  </body>
+  <script src="app.js"></script>
+</html>
